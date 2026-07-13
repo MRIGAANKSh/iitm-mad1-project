@@ -1,3 +1,4 @@
+import utils.session
 from app import create_app
 from flask import render_template
 
